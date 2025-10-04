@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects</title>
+<style>
+  body { font-family: 'Segoe UI', sans-serif; margin:0; background:#ecf0f1; color:#333; }
+  a { text-decoration:none; color:inherit; }
+
+  header { 
+    background:#2c3e50; 
+    color:white; 
+    padding:15px 50px; 
+    display:flex; 
+    justify-content:space-between; 
+    align-items:center; 
+    position:sticky; 
+    top:0; 
+    z-index:100;
+  }
+  header h1 { font-size:28px; }
+  nav a { 
+    margin-left:20px; 
+    color:white; 
+    font-weight:bold; 
+    padding:5px 10px; 
+    border-radius:5px; 
+    transition:0.3s; 
+  }
+  nav a:hover { background:#fceabb; color:#2c3e50; }
+
+  section { padding:60px 50px; text-align:center; }
+  .project-grid { 
+    display:flex; 
+    flex-wrap:wrap; 
+    gap:20px; 
+    justify-content:center; 
+  }
+  .project { 
+    background:white; 
+    border-radius:10px; 
+    padding:20px; 
+    width:300px; 
+    transition:0.3s; 
+    text-align:left;
+  }
+  .project img { 
+    width:100%; 
+    height:200px;   
+    object-fit:cover; 
+    border-radius:8px; 
+    margin-bottom:15px; 
+  }
+  .project h3 { margin-bottom:10px; }
+  .project p { font-size:14px; line-height:1.6; }
+  .project:hover { 
+    transform:translateY(-5px); 
+    box-shadow:0 8px 15px rgba(0,0,0,0.1); 
+  }
+
+  @media(max-width:768px) {
+    header { flex-direction:column; gap:10px; }
+    nav a { margin-left:0; margin-right:15px; }
+    .project-grid { flex-direction:column; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>My Projects</h1>
+  <nav>
+    <a href="index.html">About</a>
+    <a href="skills.html" target="_blank">Skills</a>
+    <a href="projects.html" target="_blank">Projects</a>
+    <a href="resume.html" target="_blank">Resume</a>
+    <a href="contact.html" target="_blank">Contact</a>
+  </nav>
+</header>
+
+<section>
+  <div class="project-grid">
+    
+    <div class="project">
+      <img src="market.jpg" alt="Local Market Finder">
+      <h3>Local Market Finder</h3>
+      <p>
+        Local Market Finder is a web-based application designed to help users discover 
+        and explore local markets, vendors, and products in their area. The platform 
+        provides a user-friendly interface for both customers and vendors, bridging 
+        the gap between local businesses and their communities.
+      </p>
+    </div>
+    
+    <div class="project">
+      <img src="chatbot.jpg" alt="College Chatbot">
+      <h3>College Chatbot</h3>
+      <p>
+        The College Chatbot is an intelligent web-based assistant designed to provide 
+        students, faculty, and visitors with instant information about college services, 
+        events, and resources. The chatbot helps automate responses to frequently asked 
+        questions, improving accessibility and user experience.
+      </p>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>

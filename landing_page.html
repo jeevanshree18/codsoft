@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Coding Bootcamp</title>
+  <style>
+        * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      background-color: #222;
+      color: white;
+    }
+    header .logo {
+      font-size: 24px;
+      font-weight: bold;
+    }
+    header nav a {
+      color: white;
+      margin-left: 20px;
+      text-decoration: none;
+    }
+    header nav a:hover {
+      text-decoration: underline;
+    }
+
+    #hero {
+      text-align: center;
+      padding: 100px 20px;
+      background: linear-gradient(to right, #ff416c, #ff4b2b);
+      color: white;
+    }
+    #hero button {
+      margin-top: 20px;
+      padding: 15px 35px;
+      border: none;
+      background-color: white;
+      color: #ff4b2b;
+      font-weight: bold;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    #hero button:hover {
+      background-color: #f0f0f0;
+    }
+
+    #features {
+      padding: 60px 20px;
+      text-align: center;
+      background-color: #f9f9f9;
+    }
+    #features h2 {
+      margin-bottom: 40px;
+    }
+    .feature-container {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .feature-box {
+      background-color: white;
+      padding: 30px 20px;
+      width: 250px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+    .feature-box:hover {
+      transform: translateY(-5px);
+    }
+    .feature-box h3 {
+      margin-bottom: 15px;
+    }
+
+    #about {
+      padding: 60px 20px;
+      text-align: center;
+    }
+    #about h2 {
+      margin-bottom: 20px;
+    }
+    #about ul {
+      margin: 20px 0;
+      text-align: left;
+      display: inline-block;
+    }
+    #about ul li {
+      margin-bottom: 10px;
+      font-size: 16px;
+    }
+
+    #contact {
+      padding: 60px 20px;
+      text-align: center;
+      background-color: #f1f1f1;
+    }
+    #contact h2 {
+      margin-bottom: 30px;
+    }
+    #contact p {
+      margin-bottom: 10px;
+      font-size: 18px;
+    }
+    #contact a {
+      color: #ff416c;
+      text-decoration: none;
+    }
+    #contact a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      padding: 20px;
+      text-align: center;
+      background-color: #222;
+      color: white;
+    }
+
+    @media (max-width: 768px) {
+      .feature-container {
+        flex-direction: column;
+        align-items: center;
+      }
+      header {
+        flex-direction: column;
+        gap: 10px;
+      }
+      #about ul {
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">CodeBootcamp</div>
+    <nav>
+      <a href="#hero">Home</a>
+      <a href="#features">Features</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="hero">
+    <h1>Learn Coding in 30 Days!</h1>
+    <p>Join our online bootcamp and become a web developer from scratch.</p>
+    <button>Enroll Now</button>
+  </section>
+
+  <section id="features">
+    <h2>Why Choose Us?</h2>
+    <div class="feature-container">
+      <div class="feature-box">
+        <h3>Interactive Lessons</h3>
+        <p>Learn coding with live examples and exercises.</p>
+      </div>
+      <div class="feature-box">
+        <h3>Hands-on Projects</h3>
+        <p>Build real-world projects to enhance your skills.</p>
+      </div>
+      <div class="feature-box">
+        <h3>Expert Mentors</h3>
+        <p>Get guidance from experienced developers.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About the Bootcamp</h2>
+    <p>
+      Our Online Coding Bootcamp is designed for beginners who want to learn web development 
+      from scratch. We focus on practical skills, building projects, and preparing you for a 
+      career in tech. No prior experience is required!
+    </p>
+    <p>
+      By joining our bootcamp, you will learn:
+    </p>
+    <ul>
+      <li>HTML, CSS, and JavaScript for front-end development</li>
+      <li>Backend basics with Node.js and databases</li>
+      <li>How to create responsive, real-world websites and applications</li>
+      <li>Best practices in coding, debugging, and problem-solving</li>
+      <li>Collaboration skills through group projects and code reviews</li>
+    </ul>
+    <p>
+      Our goal is to provide a hands-on, interactive learning experience with support from 
+      expert mentors, practical projects, and real-world challenges. By the end of the bootcamp, 
+      you will have a portfolio of projects to showcase to potential employers or clients.
+    </p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: <a href="mailto:info@codebootcamp.com">info@codebootcamp.com</a></p>
+    <p>Phone: <a href="tel:+1234567890">+1 234 567 890</a></p>
+    <p>Follow us: 
+      <a href="#">Facebook</a> | 
+      <a href="#">Twitter</a> | 
+      <a href="#">Instagram</a>
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2025 CodeBootcamp | Made with ❤️</p>
+  </footer>
+</body>
+</html>
